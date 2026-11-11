@@ -1,0 +1,100 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Как снимать зимой? — Про фото PRO</title><meta name="description" content="«Мороз и солнце, день чудесный!» Как ни банально, но зимой и в самом деле можно сделать великолепные фотографии, нужно лишь учесть ряд особенностей…"><link rel="canonical" href="https://prophotopro.ru/archives/1610"><link rel="stylesheet" href="/restore.css"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script>
+<script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script>
+<script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a href="/">Про фото PRO</a><p>Будь PROфессионалом!</p></div></header><nav><div class="wrap"><a href="/">Главная</a></div></nav><div class="wrap hero"><img src="/assets/6aff0a250cc22a6bb92d2623e485fa8ebd6942d9abdf436ea938bb1ead0449fd.png" alt="Про фото PRO — всё о фотографии: уроки, статьи, обработка и обзоры"></div><div class="wrap layout"><main><article><h1>Как снимать зимой?</h1><p class="date">Обновлено: <time datetime="2026-11-11">2026-11-11</time></p><div class="post-content">
+<p>«Мороз и солнце, день чудесный!» Как ни банально, но зимой и в самом деле можно сделать великолепные фотографии, нужно лишь учесть ряд особенностей, присущих именно этому времени года. Ниже представлено несколько советов о том, как лучше снимать в зимний период. Но одно правило, не имеющее прямого отношения к собственно фотосъемке, лучше учесть в самом начале: утепляйтесь! Никакой фотосессии не получится, если вы замерзнете через десять минут или же отморозите пальцы на четвертом–пятом кадре. Так что если вы оделись по сезону, то берите камеру – и вперед!</p>
+<h2>Следите за техникой</h2>
+<p>В инструкциях к большинству фотоаппаратов можно прочитать, что съемки на морозе не рекомендуются или вовсе запрещены. На самом деле, если речь не идет об экстремальных морозах, вреда камере вы не причините.</p>
+<p>Однако следует все же следить за ее состоянием: если экран начал работать с задержкой или тем более фокусировка идет существенно медленнее обычного, то стоит прекратить фотосессию. И помните о том, что на морозе аккумулятор разряжается существенно быстрее.</p>
+<p>К слову, после возвращения с улицы не доставайте камеру из сумки и не включайте хотя бы несколько часов: дело в том, что иначе из-за резкой смены окружающей температуры образуется конденсат, который может вызвать ряд неприятных последствий для камеры и объективов.</p>
+<h2>Компенсируйте экспозицию и баланс белого</h2>
+<p>Чаще всего на мороз с камерой выходят ради ярких снимков с голубым небом и искрящимся снегом. Но вот как раз эта особенность окружающего пейзажа и может сыграть злую шутку: автоматика камеры, стремясь скомпенсировать яркость снега, затемняет весь снимок, а значит, вероятны потери в тенях.</p>
+<p>«Лечится» это просто, предварительной поправкой экспозиции в плюс. Главное при этом – не перестараться и не добиться пересвета, так что сверяйтесь с гистограммой.</p>
+<p>С балансом белого ситуация схожа – автоматика ошибается, и это приводит к синеве на снимках, так что корректировка баланса белого необходима (включая последующую точную корректировку, поэтому снимать, как и всегда, лучше в RAW).</p>
+<h2>Продумывайте съемку в пасмурную погоду</h2>
+<p>В принципе, о съемке в пасмурную погоду необходимо знать две основных вещи. Во-первых, точно так же компенсируйте экспозицию в плюс. Да, даже если день пасмурный, для камеры снег все равно остается слишком ярким объектом, который она будет стремиться затенить.</p>
+<p>Во-вторых, не стоит пытаться в пасмурную погоду делать съемки сложных объектов: почти наверняка они получатся не самыми удачными.</p>
+<p>Будет лучше, если в такую погоду вы остановитесь на лаконичных фотографиях с минимумом объектов или же на сюжетной съемке, непосредственно связанной с такой погодой.</p>
+<h2>Ищите яркие объекты в кадре</h2>
+<p>Зима, как известно, тяготеет к монохромности, а значит, на фоне белого (ну или серого) снега выгодно будут выделяться более яркие объекты, особенно если они по-настоящему яркие.</p>
+<p>Насыщенные цвета – красный, зеленый, синий, оранжевый и другие – эффектно выделят объект на снимке и обязательно привлекут внимание. За примерами далеко ходить не надо: ну кто из нас не фотографировал засыпанный снегом куст рябины?</p>
+<h2>Используйте темное время суток</h2>
+<p>Зима – тот редкий случай, когда съемки в сумерках могут по эффектности поспорить с дневными фотографиями.</p>
+<p>Просто нужно выбрать место, где много огней, предпочтительно разноцветных, то есть почти наверняка это будет парк, в котором есть качественная подсветка.</p>
+<p>Отражаясь от снега и льда, она создает совершенно чудесную картину, преображая даже пейзажи, которые днем выглядят уныло и непримечательно. А как красив медленно падающий снег в свете фонарей!</p>
+<h2>Снегопад – не помеха</h2>
+<p>Кстати о снегопаде: если на улице не метель с намеком на буран, то падающий снег – отнюдь не помеха для отличных кадров, нужно лишь учитывать несколько нюансов.</p>
+<p>Во-первых, не пользуйтесь вспышкой! Снежинки – это крошечные кристаллы, так что бессистемное отражение света во все стороны вам гарантировано.</p>
+<p>Во-вторых, огромное значение приобретает выдержка, поскольку от нее зависит, как именно на снимке отобразится падающий снег – будет ли это медленное падение (короткая выдержка) или же динамичный полет (длинная выдержка).</p>
+<p>Ну и не забывайте периодически очищать фильтр объектива от налипшего снега, чтобы не обнаружить на снимке совершенно ненужные пятна. Кстати, о снежинках. Взгляните на творчество Сергея Кичигина и почувствуйте заряд вдохновения!</p>
+</div></article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск</label><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></form><h3>Разделы</h3><a href="/">Главная</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=1" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script>
+
+</body></html>
