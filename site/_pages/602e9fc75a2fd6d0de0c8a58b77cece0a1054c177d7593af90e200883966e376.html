@@ -1,0 +1,147 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Об одной тонкости работы со студийным светом — Про фото PRO</title><meta name="description" content="В наши дни на просторах интернета и в литературе можно увидеть огромное количество схем освещения. Они дают огромные возможности возможности к созданию интересных, красив"><link rel="canonical" href="https://prophotopro.ru/archives/1677"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Об одной тонкости работы со студийным светом</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <div>
+                    В наши дни на просторах интернета и в литературе можно увидеть огромное количество схем освещения. Они дают огромные возможности возможности к созданию интересных, красивых кадров. Но есть одно НО.<br>
+                    В большинстве материалов подобного рода описываются направления расстановки всех осветительных приборов, тип насадки на них, даже мощность и параметры фотоаппарата, но чаще всего нет одной очень немаловажной детали, а именно расстояния от источника света до предмета, освещать который он должен.<br>
+                    Этот пробел я и хочу сегодня восполнить, рассказав об основных принципах, которые надо знать, расставляя свет по студии :)<br>
+                    <br>
+                    <br>
+                    <br>
+                    <i>Итак, что же меняет такая, казалось бы, незначительная деталь, как расстояние от источника света до объекта?</i>
+
+                    <p>В этой заметке я расскажу о двух самых важных аспектах, а именно:<br>
+                    1. равномерности распределения света<br>
+                    2. жесткости света</p>
+                    <p>Начнем по порядку.<br>
+                    Из школьного курса физики нам известно, что освещенность объектов падает по мере удаления от источника света пропорционально квадрату расстояния.<br>
+                    Попросту говоря, чем дальше у нас источник света, тем темнее объект.</p>
+                    <p>Казалось бы, мы можем открыть диафрагму, увеличить чувствительность, в чем же проблема?<br>
+                    Проблема в том, что люди, которых мы снимаем, тоже имеют размер :)<br>
+                    И если источник, поставленный чуть выше головы модели недалеко от нее, освещает лицо хорошо, то ноги могут провалиться в глубокую тень. Увеличение экспозиции в этом случае приведет к пересвету на лице.<br>
+                    Вот наглядный пример того, как не надо делать:</p>
+                    <p><br>
+                    <br>
+                    <br>
+                    <br>
+                    Конечно, этот эффект может быть использован и для достижения определенных художестенных целей, например, как-то так:</p>
+                  </div>
+
+                  <div>
+                    <br>
+                    Однако, для нарушения правил ими надо сначала научиться пользоваться.<br>
+                    Вот как это может выглядеть при правильной постановке света:
+                  </div>
+
+
+                  <div>
+                    <b>Для тех, кто не дочитал рассуждения, вкратце:</b><br>
+                    <i>При съемке человека в полный рост освещение лучше ставить достаточно далеко от модели (хотя бы пару метров), иначе есть риск получить темные руки/ноги, что не всегда хорошо :)</i>
+
+                    <p>Теперь рассмотрим еще одно приложение этого простого правила - положение источника света и модели относительно фона.</p>
+                    <p>Как отмечалось выше, чем дальше объект от источника света, тем он темнее. Это значит, что, придвинув модель максимально (конечно, в пределах разумного) близко к свету и максимально далеко от фона, можно сделать любой фон темным. Это очень пригодится, если задний план не слишком хорош собой или вы просто хотите получить снимок на сером, когда за моделью размотан белый фон.<br>
+                    <br>
+                    <br>
+                    <br>
+                    Картинка в тему:</p>
+                    <p><br>
+                    Если сделать наоборот (то есть модель и фон далеко от источника), то фон освещается так же, как модель, что очень полезно при съемке в интерьере или, опять же, на белом фоне:</p>
+                    <p><br>
+                    <b>И снова то же самое вкратце:</b><br>
+                    <i>Если поставить модель и фон на примерно одинаковом расстоянии от света, то и осветятся они одинаково. Если же фон будет значительно дальше модели, он бует затемнен. В обоих случаях этим можно воспользоваться в свою пользу :)</i></p>
+                    <p>Что же касается жесткости света, то тут все просто.<br>
+                    <i>Чем дальше располагается источник света, тем жестче свет, который он дает, поэтому, если вам приходится сильно отодвигать источник от объекта (например, при съемке групп людей), то имеет смысл заменить насадку на нем на бОльшую по размеру.</i></p>
+                  </div>
+
+                  <p>Автор - Алексей Доронкин</p>
+                  <div>
+                    <div id="post-ratings-1677">
+                       <em>Оценка: <strong>0,00</strong> (голосов: <strong>0</strong>)</em>
+                    </div>
+                    <div id="post-ratings-1677-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

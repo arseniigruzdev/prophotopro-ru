@@ -1,0 +1,115 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Топ-8 ошибок начинающего фотографа — Про фото PRO</title><meta name="description" content="1. Делать фотографии исключительно при ярком свете Большинство фотографов не могут избавиться от этой привычки еще с той поры, когда цифровых фотоаппаратов не было, и пол"><link rel="canonical" href="https://prophotopro.ru/archives/5944"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Топ-8 ошибок начинающего фотографа</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <h2><strong>1. Делать фотографии исключительно при ярком свете</strong></h2>
+                  <p>Большинство фотографов не могут избавиться от этой привычки еще с той поры, когда цифровых фотоаппаратов не было, и получить красивый снимок при плохом освещении казалось невозможным. Также отказ от съемки не при ярком дневном свете характерен для обладателей камеры без видоискателя. Чем лучше освещение, тем отчетливее и насыщеннее окажется фотография, отображаемая на LCD-экране. Однако стоит учитывать, что не всегда яркий свет хорош для фотографирования, так как солнечные лучи не дают заметить какие-то интересные детали и полностью раскрыться цвету, а объекты начинают отбрасывать некрасивые черные тени. Тяжело при ярком солнце снимать людей и животных, поскольку излишнее освещение вынуждает щурить глаза. Если вы до сих не пробовали снимать в утренние или вечерние часы, или когда тучи заволокли небо, то стоит попробовать делать первые снимки, поэкспериментировав с <a href="/">настройками</a>.</p>
+                  <h2>2. Снимать в формате JPEG</h2>
+                  <p>Опытные фотографы делают снимки не в <a href="/archives/1469">JPEG, а в RAW</a>. У этого формата есть один существенный минус – фотографии занимают много места в памяти устройства и ПК. Проблема легко решается покупкой различных дополнительных носителей для хранения файлов. Почему именно RAW? По сравнению с JPEG этот формат содержит для фотографа полезную информацию о яркости света, который уловила матрица фотоаппарата. Исходя из данных, имеющихся под рукой, вы сможете изменить яркость, а значит, сделать необычные и интересные снимки. Хоть изображения JPEG «весят» меньше, но не дают фотографу полета для творчества, так как при съемке в этом формате, камера автоматически определяет экспозицию и цветовой баланс, над которыми вы можете поработать самостоятельно в различных фоторедакторах.</p>
+                  <h2>3. Снимать так, чтобы объект оказался в центре кадра</h2>
+
+                  <p>Типичная ошибка каждого второго новичка. Конечно, есть композиции, где размещать объекты в центре необходимо, но обычно такое происходит не так часто, как вы думаете. Главное, не забывать про <a href="/archives/2005">правило третей</a>. Постепенно у вас получится делать отличные снимки, обходя стандартные законы композиции, что увлекательнее и сложнее, нужно лишь тренироваться.</p>
+                  <h2>4. Фотографировать на уровне глаз</h2>
+                  <p>Еще одно вредное пристрастие начинающих фотографов, препятствующее развитию фотографического мастерства. Попробуйте снять какой-либо объект на уровне глаз, посмотреть на сделанный снимок и затем перевести взгляд на тот объект, который фотографировали. Никаких новых деталей на своем снимке вы не обнаружите. Попробуйте поменять ракурс, фотографируйте сидя или наклонившись, это добавит иных красок в ваше фото. Попробуйте делать снимки с высоты – с лестницы, крыши дома, балкона.</p>
+                  <h2>5. Не обращать внимания на задний план</h2>
+                  <p>Посторонние предметы, попавшие в кадр, могут не только придать комичности снимку, но и испортить его. Наводя объектив фотоаппарата на объект, всегда учитывайте передний и задний план. Посмотрите, не падает ли тень от каких-либо предметов, которых на снимке быть не должно. Особенно внимательным нужно быть при фотографировании в черте города, чтобы у людей в кадре «не вырастали» из головы трубы и фонарные столбы. Если избежать посторонних предметов в кадре не удается, то производите фокусировку так, <a href="/archives/2212">чтобы фон оказался размытым</a>, а модель была отчетливо видна.</p>
+
+                  <h2>6. Фотографирование популярных объектов одним и тем же способом</h2>
+                  <p>Даже в портфолио, на выставках профессиональных и опытных фотографов иногда появляются похожие снимки. Казалось бы, они сделаны идеально, придраться не к чему, однако, фото практически не отличаются и не показывают зрителю нового. Попробуйте придумать оригинальный подход, сфотографировать предмет иначе – под каплями дождя, при ночном освещении, поменяв ракурс.</p>
+
+                  <h2>7. Держать камеру в руках</h2>
+                  <p>Даже самая качественная камера не всегда обеспечивает полную стабилизацию и устраняет дрожание, поэтому для создания красивых фотографий лучше приобрести <a href="/archives/3967">штатив</a>.</p>
+                  <h2>8. Делать лишь одно фото</h2>
+                  <p>Не стоит ограничиваться одной фотографией при съемке какого-то объекта, благо современные технологии позволяют делать достаточное количество снимков. Пересмотрев несколько десятков фото модели, вы поймете, что некоторые снимки никуда не годятся, а другие получились отличными. Кроме того, изучение своих работ дает возможность избежать ошибки, совершенные при фотографировании.<br>
+                  Если вы однажды замечали за собой подобные привычки, постарайтесь избавиться от них, экспериментируйте, и вы удивитесь, какими интересными станут ваши фотоснимки.</p>
+                  <p>Статья написана специально для сайта <a href="/">Про фото PRO</a></p>
+                  <div>
+                    <div id="post-ratings-5944">
+                       <em>Оценка: <strong>0,00</strong> (голосов: <strong>0</strong>)</em>
+                    </div>
+                    <div id="post-ratings-5944-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

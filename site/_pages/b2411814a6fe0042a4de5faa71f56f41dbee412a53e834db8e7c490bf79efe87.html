@@ -1,0 +1,121 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Как не нужно снимать людей! — Про фото PRO</title><meta name="description" content="&quot;Я могу сделать человека инвалидом одним нажатием на кнопку спуска. Вы киллер? Нет, я фотограф.&quot; Возможно, по незнанию вы уже занимались членовредительством тех подопытны"><link rel="canonical" href="https://prophotopro.ru/archives/1728"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Как не нужно снимать людей!</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+
+                  <p>"Я могу сделать человека инвалидом одним нажатием на кнопку спуска. Вы киллер? Нет, я фотограф."</p>
+                  <p>Возможно, по незнанию вы уже занимались членовредительством тех подопытных, которые пожелали запечатлеться на вашу камеру. Не отпирайтесь, а предвзято пересмотрите все выполненные снимки. Отличная новость: после прочтения данной статьи подобного с вами больше никогда не повторится!</p>
+                  <p>Запоминайте, этого делать НЕЛЬЗЯ:<br>
+                  1. На портрете в полный рост обрезать модели какие-либо части тела.</p>
+                  <p>Полный рост без кистей, ступней или даже пальцев - это брак.</p>
+                  <p>2. Резать по суставам.</p>
+                  <p>Плечо в кадре есть, кисть руки есть, где локоть?! За кадром. То же самое с коленом или, не дай бог, ягодицами. Подобное выглядит ненормально и отвратительно.</p>
+                  <p>Еще один подпункт данного правила касается поколенного портрета: в кадре должны быть колени, вне зависимости от того, сидит модель, стоит или лежит.</p>
+                  <p>3. На поясном портрете руки не должны быть за кадром</p>
+                  <p>Пусть модель держит руки на талии, поднимет, скрестит на груди, отведет за голову, положит на стол, обопрется о стену, но отрезать ей руки негоже. На погрудном или плечевом портрете - пожалуйста, но не на поясном.</p>
+                  <p>4. Модель не должна прятать руки за спину</p>
+                  <p>А вы не должны ее фотографировать в такой позе ни спереди, ни сбоку. Разве что вы снимаете охранника на службе или выхватили из городской суеты прохожего при репортажной съемке.<br>
+                  <br>
+                  <br>
+                  <br>
+                  5. Носки обуви модели не должны "смотреть" прямо в кадр</p>
+                  <p>Это визуально делает ногу похожей на култышку. Стопа должна быть расположена под углом к камере. Пару-тройку десятилетий назад считалось хорошим тоном разводить носки в стороны. Сейчас мнимая косолапость на фото также приветствуется, в любом случае это лучше, чем смазанный вид стопы, снятой "в упор". Носки либо пятки модели должны сходиться, не обязательно в кадре, где-то в перспективе.</p>
+                  <p>6. При съемке в прыжке руки не должны быть на уровне пояса или ниже</p>
+                  <p>Когда вы фотографируете модель в прыжке, ее руки (или хотя бы одна рука) должны быть выше уровня пояса, возле головы, над головой. Иначе получится неестественный снимок, на котором изображена попытка сымитировать прыжок.</p>
+                  <p>7. Руки не должны быть полностью в карманах</p>
+                  <p>Кисти рук модели не должны быть полностью погруженными в карманы, это также вызывает ассоциации с членовредительством. Снаружи должен быть большой палец либо кисть должна быть погруженной в карман частично.</p>
+                  <p>8. Рога к лицу лишь оленям</p>
+                  <p>Обращайте внимание, чтобы из головы модели не росли деревья, столбы, телевизионные вышки, расположенные на заднем плане снимка.</p>
+                  <p>9. Нежелательна съемка модели со сжатыми кулаками</p>
+                  <p>Разве что вы снимаете боксера или хотите передать на фото настроение агрессии. Даже просто сжатая рука говорит о закрепощенности, сжатости модели, как минимум недружелюбности по отношению к фотографу.</p>
+                  <p>Сейчас самые любознательные побегут перелистывать не только собственноручно отснятый материал, но и страницы глянцевых журналов. Несомненно, в них вы увидите массу несоответствий перечисленным правилам. Это говорит лишь о том, что не боги горшки обжигают, и не супер-профессионалы работают за приличные гонорары. Зато вы действительно поймете, что несоблюдение правил делает из снимаемых вами людей инвалидов.</p>
+                  <div>
+                    <div id="post-ratings-1728">
+                       <em>Оценка: <strong>5,00</strong> (голосов: <strong>1</strong>)</em>
+                    </div>
+                    <div id="post-ratings-1728-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

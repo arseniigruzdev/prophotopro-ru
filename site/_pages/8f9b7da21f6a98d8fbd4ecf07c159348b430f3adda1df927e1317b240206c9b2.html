@@ -1,0 +1,120 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Как получить красивые световые линии на фотографии? — Про фото PRO</title><meta name="description" content="Тем, кто раньше не пытался создавать фотографии с красивыми световыми линиями, стоит немного поэкспериментировать с выдержкой и экспозицией. Как только азы будут освоены,"><link rel="canonical" href="https://prophotopro.ru/archives/1466"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Как получить красивые световые линии на фотографии?</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <div>
+                    <p>Тем, кто раньше не пытался создавать фотографии с красивыми световыми линиями, стоит немного поэкспериментировать с выдержкой и экспозицией. Как только азы будут освоены, можно переходить на новый уровень. Возможно, помогут 5 профессиональных советов.</p>
+                  </div>
+                  <div>
+
+
+                    <p><strong>1. Ищите размер или даже не пытайтесь снимать</strong></p>
+                    <p>Вряд ли кого-то удивят снимки с крошечными линиями света. Нет, хочется большего, как на фотографиях ночных мегаполисов с длинными светящимися шлейфами, пересекающими кадр!</p>
+                    <p>На самом деле, предметы будут казаться намного масштабнее, если просто подойти ближе. Можно усилить эффект, используя широкоугольные объективы. Еще один вариант – снимать объект снизу, это увеличит его визуально. Нетрудно заметить, что человек, которого сфотографировали с нижней точки, выглядит выше и крупнее. Аналогичная закономерность действует и по отношению к световым шлейфам.</p>
+                    <p>Итак, главное правило – оказаться как можно ниже и ближе. Разумеется, важно помнить о безопасности, особенно, когда предстоит фотографировать стремительный поток автомобилей и тому подобное. В подобных случаях штатив с камерой следует располагать максимально низко и таким образом, чтобы ножки упирались в бордюр.</p>
+                    <p>Этот простой совет поможет сделать световые линии намного длиннее и эффектнее.</p>
+                    <p><strong>2. Проявите фантазию, откажитесь от однообразной композиции</strong></p>
+                    <p>Разглядывая фотографии с потрясающими световыми шлейфами, понимаешь, что без них они выглядели бы куда проще. Пришло время отказаться от скучных композиций, они не впечатляют. Фотографируя трассы из огней, важно заранее представить, как это будет выглядеть на снимке, чтобы найти наилучшее визуальное решение.</p>
+                    <p>Световые линии напоминают потоки быстрых рек и фотограф может управлять ими в своем воображении. Кому понравится ручей, примитивно разделяющий кадр на равные части? Нет, это уныло, ведь линии могут создавать уникальные траектории. Необходимо обращать внимание на то, где начнется световая линия, и где она покинет кадр.</p>
+                    <p>Как правило, самые насыщенные и яркие участки будут там, где автомобили начинают движение. Все просто – этот участок и нужно рассматривать в качестве главного объекта, отводя ему место в соответствии с правилом третей. Линии должны пересекать кадр и заканчиваться либо в углу, либо красиво “растворяться” в пространстве. Эти исчезающие точки желательно размещать в противоположной от главного объекта трети. Например, когда начальная точка шлейфа находится в нижнем левом углу, заканчиваться она должна в верхнем правом. Композиция оживет особым ощущением движения.</p>
+                    <p>Иногда появляется возможность занять безопасное место в центре дороги с оживленным движением с обоих сторон, тогда фотографии будут симметричными. Чтобы снимок получился действительно интересным, стоит поискать какой-либо примечательный объект вблизи. Это может быть мост или здание возле дороги. Непременно нужно дождаться, когда двустороннее движение будет равномерно насыщенным, чтобы композиция была сбалансированной. Конечно, важно позаботиться о безопасности и не рисковать, выбегая под колеса автомобилей с камерой.</p>
+                    <p><strong>3. Изолировать световые линии от общей сцены</strong></p>
+                    <p>Это замечательный прием, позволяющий создавать удивительные абстрактные световые линии. Необходимо правильно выбрать место – встать там, где появляются огни автомобилей. Отличной позицией будет переход скоростной магистрали. В кадре не нужны другие огни, здания и прочие объекты. Однако стоит поискать участок, где дорога не просто ровная, а красиво изгибается. Затем важно переэкспонировать снимок так, чтобы все, кроме огней машин и уличного освещения, скрывала густая темнота.</p>
+                    <p>Если есть необходимость усилить эффект, придется поработать над экспозицией и цветом уже на компьютере, используя Lightroom или Photoshop: откорректировать баланс белого, поэкспериментировать с кривыми тонов и насыщенностью. В итоге можно получить очень удачную абстрактную фотографию с уникальными линиями света на абсолютно темном фоне.</p>
+                    <p><strong>4. Для световых линий не всегда нужны автомобили</strong></p>
+                    <p>Вопреки распространенному мнению, для снимков с оригинальными световыми линиями можно использовать не только светящиеся фары автомобилей. Главное, устроить фотосессию в темное время суток и найти любой объект, который движется и излучает свет. Это могут быть поезда, автобусы, трамваи, огни велосипедов и мотоциклов и даже группа детишек, размахивающих светящимися палочками. Правила композиции остаются прежними, но появится возможность поупражняться там, где автомобили не ездят, и устроить фотоэксперименты с необычными световыми линиями.</p>
+                    <p><strong>5. Создать световые линии самостоятельно</strong></p>
+                    <p>Кто сказал, что нужно непременно стоять и ждать, пока что-то светящееся пронесется мимо? Можно просто поставить штатив, установить длинную экспозицию, использовать 10-секундную задержку, сесть за руль и колесить вокруг камеры. :)</p>
+                    <p>Здесь ограничений нет, у каждого свой способ креатива, потом из результатов фотосессии отбирают наиболее удачные кадры. Эта техника еще действеннее, если заручиться помощью товарища. Один ведет автомобиль, другой снимает. В качестве площадки подойдет пустой парк или окружная дорога. Просто создавайте уникальные линии для потрясающих фотографий!</p>
+                  </div>
+
+                  <div>
+                    <div id="post-ratings-1466">
+                       <em>Оценка: <strong>5,00</strong> (голосов: <strong>1</strong>)</em>
+                    </div>
+                    <div id="post-ratings-1466-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

@@ -1,0 +1,135 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Обработка за 30 секунд! 4 рабочих метода для новичков — Про фото PRO</title><meta name="description" content="Каждый мечтает иметь красивые фотографии, но ни одному человеку в здравом уме не хочется торчать часами в графических редакторах, обрабатывая снимки пипеткой… А реально л"><link rel="canonical" href="https://prophotopro.ru/archives/7509"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Обработка за 30 секунд! 4 рабочих метода для новичков</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <p>Каждый мечтает иметь красивые фотографии, но ни одному человеку в здравом уме не хочется торчать часами в графических редакторах, обрабатывая снимки пипеткой…</p>
+                  <p>А реально ли обработать фотографию за 30 секунд?</p>
+                  <p>Сегодня я поделюсь с вами профессиональными методами, с помощью которых можно привести снимок в порядок буквально в несколько кликов мышки.</p>
+                  <p>От простой цветокоррекции, до устранения красноты с лица и создания объёмных глаз.</p>
+                  <p><a href="/wp-content/uploads/2015/12/1.jpg"><img src="/wp-content/uploads/2015/12/1.jpg" alt="1" loading="lazy" decoding="async"></a></p>
+
+                  <h2>Метод № 1. Поднимаем качество снимка в один клик</h2>
+                  <p><em>Время на обработку: 10 секунд</em><br>
+                  <em>Сложность: 1 действие</em></p>
+                  <p><a href="/wp-content/uploads/2015/12/2.jpg"><img src="/wp-content/uploads/2015/12/2.jpg" alt="2" loading="lazy" decoding="async"></a><br>
+                  <a href="/wp-content/uploads/2015/12/3.jpg"><img src="/wp-content/uploads/2015/12/3.jpg" alt="3" loading="lazy" decoding="async"></a>Я уже много раз говорил о том, что зеркалка (в отличие от мыльницы), выдаёт на компьютер необработанные фотографии, поэтому они столь сильно отличаются от того результата, который мы видим на дисплее фотокамеры.</p>
+                  <p>Чтобы получить тот же результат, что вы видите на экране своего фотоаппарата, достаточно загрузить фотографию в Adobe Lightroom и в графе «Калибровка камеры» перевести значение из Adobe Standard в Camera Standard.</p>
+                  <p>И всё.Вы получаете снимок с теми же корректировками, которые делает процессор вашего фотоаппарата - более резкий, насыщенный и живой! (пример смотрите выше)</p>
+
+                  <h2>Метод № 2. Исправляем промахи с настройками</h2>
+                  <p><em>Время на обработку: 30 секунд</em><br>
+                  <em>Сложность: 3 действия</em></p>
+
+                  <p>Что делаем?</p>
+                  <p>Открываем фотографию в программе Adobe Lightroom, корректируем немного «Контраст», «Экспозиция» в плюс, а графу «Свет» в минус, чтобы сгладить яркие участки.</p>
+                  <p>Этим действием мы исправляем:</p>
+                  <p>- неправильные настройки фотоаппарата<br>
+                  - неправильную вспышку<br>
+                  - недочеты дешевой зеркалки<br>
+                  - тусклые пейзажи и портреты</p>
+                  <p>Каждые 5 секунд на планете минимум 2 фотографа улучшают свои снимки данным способом, ибо это самый легкий путь сделать любую фотографию "вкуснее". Снимок сразу "прибавляет в цене", становится сочнее и приятнее глазу.</p>
+
+                  <h2>Метод № 3. Добавляем блеска</h2>
+                  <p><em>Время на обработку: 1 минута на действие</em><br>
+                  <em>Сложность: 3 действия и работа кистью</em></p>
+                  <p><a href="/wp-content/uploads/2015/12/5.jpg"><img src="/wp-content/uploads/2015/12/5.jpg" alt="5" loading="lazy" decoding="async"></a></p>
+                  <p>Глаза, в которых видна целая Вселенная, белоснежная улыбка и бархатная кожа - всего этого можно добиться, выбрав в Lightroom инструмент «Кисть», и далее - то, что вашей душе угодно. Там уже есть готовые установки отбеливания зубов, корректировку кожи и глаз.</p>
+                  <p>Вы просто водите кистью по нужной области снимка.</p>
+                  <p>Правда, делать это нужно аккуратно, дабы не испортить фотографию.</p>
+
+                  <h2>Метод № 4. Убираем красноту с лица</h2>
+                  <p><em>Время на обработку: 20 секунд</em><br>
+                  <em>Сложность: 1 действие</em></p>
+                  <p><a href="/wp-content/uploads/2015/12/6.jpg"><img src="/wp-content/uploads/2015/12/6.jpg" alt="6" loading="lazy" decoding="async"></a></p>
+                  <p>Загоняем снимок в Lightroom, спускаемся в боковом меню до пункта «Калибровка камеры» и убавляем насыщенность красного цвета. Таким образом у вас всегда будут классно получаться зимние фотографии, фотографии с загорелыми лицами из отпусков, похмельные физиономии после Нового Года… Иными словами, почти все портретные снимки! :)</p>
+                  <p>Автор: Александр Заморин</p>
+                  <div>
+                    <div id="post-ratings-7509">
+                       <em>Оценка: <strong>0,00</strong> (голосов: <strong>0</strong>)</em>
+                    </div>
+                    <div id="post-ratings-7509-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

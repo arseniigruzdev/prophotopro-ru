@@ -1,0 +1,215 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Создаем чистый фон в Фотошопе — Про фото PRO</title><meta name="description" content="При ретушировании очень часто приходится сталкиваться с ситуацией, когда вы, используя в качестве фона бесшовную бумажную либо, например, виниловую текстуру или же какую-"><link rel="canonical" href="https://prophotopro.ru/archives/890"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>Создаем чистый фон в Фотошопе</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <div>
+                    При ретушировании очень часто приходится сталкиваться с ситуацией, когда вы, используя в качестве фона бесшовную бумажную либо, например, виниловую текстуру или же какую-то ткань, она, в итоге, оказывается несколько загрязненной. Здесь может быть несколько решений, одно из которых – приобрести пылесос, и попросить своего ассистента проходится им по фону в перерывах между снимками.
+                  </div>
+                  <div>
+                    <p>Другое, более приемлемое решение, которому посвящен этот урок по фотошопу, предусматривает создание чистого фона уже в процессе постобработки. Конечно, можно просто клонировать чистые участки и покрыть ими загрязненные, но как быть, если таких участков слишком много? Тогда этот метод становится неэффективным. Точно так же, как неэффективным становится и простое размытие, способное дать непредсказуемый результат.<br>
+                    На использованном здесь изображении я уже подчистил пол. Теперь можно заняться фоном.</p>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Иногда проблему вдоль краев можно решить с помощью инструмента Рамка (Crop tool). Но я познакомлю вас с методом, при котором площадь проблемных участков искусственно увеличивается, сохраняя эффект от имеющихся градиента и теней.</p>
+                      <p>Создайте выделенную область вдоль края фона, так, чтобы она почти касалась модели. С этим фрагментом фона мы и будем работать. Мы увеличим данную область в размере, покрывая ею проблемные участки слева.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Нажатием Cmd/Ctrl+C скопируйте эту область в буфер обмена, после чего, нажав Cmd/Ctrl+V, вставьте эту область на новый слой.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Теперь активируйте Свободную трансформацию (Ctrl+T) и вытяните выделенную область влево, покрывая проблемный участок. При этом правая часть выделенной области может так же сместиться, поэтому, возможно, вам придется вернуть ее в прежнее положение.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Создайте для этого слоя маску, после чего можно будет приступать к прокрашиванию нужных нам областей.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Выберите большую мягкую кисть белого цвета, уменьшите ее Жесткость (Hardness) до 0%. Это обеспечит наилучшее растворение в существующем фоне. Прокрасьте поверхность проблемной области.<br>
+                      Итак, выделите следующую область, и повторите процесс. Здесь вы выделил область в верхней части холста. Затем нажатием Shift+Cmd/Ctrl+C скопировал совмещенные данные, и вставил все на новый слой. Растяните эту область, создайте для нее маску и прокрасьте ее.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Ниже вы можете увидеть результат после тщательного прокрашивания и маскирования. Выбранный для этого урока снимок очень хорошо демонстрирует потенциальные проблемы. Например, какие-либо объекты или часть модели может оказаться слишком близко к краю, как волосы в данном примере. В результате может появиться “дырка”. Точно такие же проблемы мы можем наблюдать вблизи ног.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Это очень легко исправить. Воспользуйтесь для этого инструментом Штамп (Clone Stamp) и/или Восстанавливающая кисть (Healing Brush), создайте новый слой и обработайте проблемные участки. Не забудьте установить, при этом, режим Активный и ниже (Current &amp; Below). На этом же слое можете подправить с помощью восстанавливающей кисти большего размера большие участки со складками.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Теперь подчистим показанную ниже часть холста, избавив ее от складок. При детальном рассмотрении можно разглядеть их здесь великое множество.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Для этого нам понадобится слой, объединяющий в себе все видимые слои. Его можно создать при помощи сочетания клавиш Shift+Cmd/Ctrl+Opt/Alt+E. Затем пройдите в меню Фильтр &gt; Размытие по поверхности (Filter&gt;Surface Blur). Поэкспериментируйте с настройками фильтра. Подберите настолько большую величину радиуса, чтобы распрямить складки, но следите за тем, чтобы размытие не коснулось модели.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Создайте для этого слой-маску, залейте ее черным цветом, и, при помощи белой кисти прокрасьте поверхность маски, проявляя размытие только там, где нужно. Особенно тщательно обработайте области, вплотную прилегающие к контурам модели.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Теперь особенно зоркие из вас смогут разглядеть, что искусственно распрямленные участки выделяются из-за их зернистости. То есть на поверхности модели у нас есть заметный шум, а вот на фоне его нет. Если вы хотите, чтобы ваши отретушированные работы выглядели безупречно, никогда не оставляйте такие нюансы без внимания. Итак, переключитесь на палитре слоев с маски на сам слой. Затем пройдите в меню Фильтр &gt; Шум &gt; Добавить шум (Filter&gt;Noise&gt;Add Noise). Здесь будет достаточно Равномерного (Uniform), Монохромного (Monochromatic) шума с величиной Эффекта: 0,6%. В зависимости от каждого конкретного случая данные параметры подбираются индивидуально.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Сейчас, при детальном рассмотрении снимка после проведенной зачистки, мы можем заметить, что выглядит заметно лучше, чем был в начале. И теперь, когда мы детально проработали области, непосредственно прилегающие к границам контура модели, можно применить к остальной поверхности фона более грубый метод, такой, как например, гауссовское размытие: Фильтр &gt; Размытие &gt; Размытие по Гауссу (Filter &gt; Blur &gt; Gaussian Blur).</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Выделите на палитре слоев объединенный ранее слой. Затем снова нажмите Shift+Cmd/Ctrl+Opt/Alt+E и примените к копии гауссовское размытие, самостоятельно подобрав величину радиуса, достаточную для смягчения фона. В моем случае я задал значение: 80. В завершение можете добавить этому слою еще и шум, так как было описано выше.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Обратите внимание на маску. Я сохранил расстояние достаточное для того, чтобы избежать потускнения цветов. Кроме того, я предлагаю еще немного размыть области, вплотную прилегающие к контуру модели. Итак, снова воспользуйтесь сочетанием клавиш Shift+Cmd/Ctrl+Opt/Alt+E, и примените еще один фильтр с гауссовским размытием, задав, на этот раз, величину радиуса: 20. Повторите процесс с окрашиванием поверхности маски, уделив особое внимание областям, граничащим с моделью.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p>Неплохо, правда? В качестве последнего штриха я предлагаю создать виньетку, и на этом можно закончить.</p>
+                    </div>
+                  </div>
+                  <div>
+
+
+                    <div>
+                      <p><sub>Источник: http://zerolayer.ru/</sub></p>
+                    </div>
+                  </div>
+                  <div>
+                    <div id="post-ratings-890">
+                       <em>Оценка: <strong>4,00</strong> (голосов: <strong>1</strong>)</em>
+                    </div>
+                    <div id="post-ratings-890-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

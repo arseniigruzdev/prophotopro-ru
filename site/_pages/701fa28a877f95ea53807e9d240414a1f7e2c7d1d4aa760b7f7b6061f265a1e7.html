@@ -1,0 +1,198 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>КАК СДЕЛАТЬ РАМКУ В ФОТОШОП — Про фото PRO</title><meta name="description" content="Чтобы сделать рамку в фотошоп, совсем не обязательно хорошо знать программу. Достаточно и минимальных знаний фотошопа. Итак, начинаем от простого к более сложному. Способ"><link rel="canonical" href="https://prophotopro.ru/archives/7694"><link rel="stylesheet" href="/restore.css?v=20261114-full"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></div></nav><div class="wrap layout"><main id="main"><article class="entry"><h1>КАК СДЕЛАТЬ РАМКУ В ФОТОШОП</h1><p class="date">Обновлено <time datetime="2026-11-14">14.11.2026</time></p><div>
+                  <p>Чтобы сделать рамку в фотошоп, совсем не обязательно хорошо знать программу.</p>
+                  <p>Достаточно и минимальных знаний фотошопа.</p>
+                  <p>Итак, начинаем от простого к более сложному.</p>
+                  <h2><strong>Способ 1</strong> – <strong>выполнить обводку</strong>.</h2>
+                  <p>Открываем изображение. Выделяем или все изображение или его часть.</p>
+                  <p>Если необходимо сделать рамку для всего изображения, то лучше всего использовать сочетание клавиш CTRL+A, если же необходимо выделить часть изображения используем инструменты выделения.</p>
+                  <p>После того, как выделение готово, идем в &lt;Редактирование&gt; –&lt;выполнить обводку&gt;<img src="/wp-content/uploads/2016/01/1.png" alt="1" loading="lazy" decoding="async"></p>
+                  <p>В появившемся окне выбираем указываем толщину,  цвет,  расположение обводки –внутри.</p>
+                  <p><img src="/wp-content/uploads/2016/01/2.png" alt="2" loading="lazy" decoding="async"> <img src="/wp-content/uploads/2016/01/3.png" alt="3" loading="lazy" decoding="async"></p>
+                  <p>Если же будет выбрано расположение обводки –снаружи-, то тогда размер изображения можно уменьшить воспользовавшись командой –Свободное трансформирование –  сочетание клавиш CTRL+T, удерживая клавишу Shift для сохранения пропорций.</p>
+                  <p><img src="/wp-content/uploads/2016/01/4.png" alt="4" loading="lazy" decoding="async"></p>
+                  <p>Или же увеличить размер холста на необходимые размеры.</p>
+                  <p><img src="/wp-content/uploads/2016/01/5.png" alt="5" loading="lazy" decoding="async"></p>
+                  <p>Из вышесказанного вытекает</p>
+                  <h2><strong>Способ 2</strong>: <strong>с использованием подлежащего слоя</strong>:</h2>
+                  <p>Полученное пустое пространство можно заполнить любым цветом, градиентом  или текстурой на новом слое.</p>
+                  <p>При этом слой с изображением должен находиться выше цветного слоя или слоя с текстурой.</p>
+                  <p>Если же ваш слой с изображением является фоновым, то его следует перевести в обычный слой, дважды кликнув по нему и нажать в появившемся окне ОК.</p>
+                  <p><img src="/wp-content/uploads/2016/01/6.png" alt="6" loading="lazy" decoding="async"></p>
+
+                  <h2><strong>Способ 3. Используем стили.</strong></h2>
+                  <p>Создаем новый слой над слоем с изображением и заливаем его любым стилем. Стили на любой вкус можно скачать в Интернет.</p>
+                  <p>Выделяем, допустим, овальную область, очищаем ее – нажимая клавишу Del.</p>
+                  <p><img src="/wp-content/uploads/2016/01/72.jpg" alt="7" loading="lazy" decoding="async"></p>
+                  <p>При этом нижний слой с изображением можно перемещать, подгоняя под полученную рамку.</p>
+                  <p>Можно добавить текст, также применив к нему стиль.</p>
+                  <p><img src="/wp-content/uploads/2016/01/81.jpg" alt="8" loading="lazy" decoding="async"></p>
+
+                  <h2><strong>Способ 4. Используем параметры наложения – стили слоя</strong>.</h2>
+                  <p>Создаем новый документ, допустим 10 см х15 см.</p>
+                  <p>Заливаем слой понравившемся узором.</p>
+                  <p>Выделяем область,  ощищаем содержимое – клавиша Del</p>
+                  <p>Снимаем выделение, Ctrl+D.</p>
+                  <p>Дважды кликаем по слою, или же вызываем параметры наложения, кликнув по значку :</p>
+                  <p><img src="/wp-content/uploads/2016/01/91.jpg" alt="9" loading="lazy" decoding="async"></p>
+                  <p>Выбираем параметры наложения, допустим: тень, тиснение, обводка.</p>
+                  <p><img src="/wp-content/uploads/2016/01/10.jpg" alt="10" loading="lazy" decoding="async"></p>
+                  <p>Под полученный слой помещаем  изображение.</p>
+                  <p><img src="/wp-content/uploads/2016/01/112.jpg" alt="11" loading="lazy" decoding="async"></p>
+
+                  <h2><strong>Способ 5. маски в фотошоп. </strong></h2>
+                  <p>Открываем изображение, добавляем новый слой.</p>
+                  <p><img src="/wp-content/uploads/2016/01/121.jpg" alt="12" loading="lazy" decoding="async"></p>
+                  <p>На новом слое создаем быструю маску – клавиша Q.</p>
+                  <p>Затем свободная трансформация – уменьшаем маску в размере.</p>
+                  <p>Идем в Фильтр –Штрихи- Аэрограф.</p>
+                  <p><img src="/wp-content/uploads/2016/01/131.jpg" alt="13" loading="lazy" decoding="async"></p>
+                  <p>Размеры устанавливаем по своему вкусу</p>
+                  <p><img src="/wp-content/uploads/2016/01/142.jpg" alt="14" loading="lazy" decoding="async"></p>
+                  <p>Выходим из быстрой маски: еще раз нажимаем клавишу Q</p>
+                  <p>Получили выделение:</p>
+                  <p><img src="/wp-content/uploads/2016/01/151.jpg" alt="15" loading="lazy" decoding="async"></p>
+                  <p>Инвертируем выделение</p>
+                  <p><img src="/wp-content/uploads/2016/01/161.jpg" alt="16" loading="lazy" decoding="async"></p>
+                  <p>Заливаем выделенную область (слой 1) цветом или градиентом.</p>
+                  <p>Снимаем выделение.</p>
+                  <p><img src="/wp-content/uploads/2016/01/17.jpg" alt="17" loading="lazy" decoding="async"></p>
+
+                  <h2><strong>Способ 6. Используем растровые фигуры.</strong></h2>
+                  <p>Открываем изображение, разблокируем фоновый слой.</p>
+                  <p><img src="/wp-content/uploads/2016/01/18.jpg" alt="18" loading="lazy" decoding="async"></p>
+                  <p>В панели инструментов выбираем растровую фигуру, которая больше устраивает для получения рамки. Фигуры также можно найти в сети Интернет.</p>
+                  <p><img src="/wp-content/uploads/2016/01/19.jpg" alt="19" loading="lazy" decoding="async"> <img src="/wp-content/uploads/2016/01/20.jpg" alt="20" loading="lazy" decoding="async"></p>
+                  <p>Выделяем нужный фрагмент</p>
+                  <p><img src="/wp-content/uploads/2016/01/211.jpg" alt="21" loading="lazy" decoding="async"></p>
+                  <p>Меняем расположение слоев, и нажав клавишу Alt встаем мышкой между слоями.</p>
+                  <p>Появится значок – кликаем.</p>
+                  <p>маски в фотошоп</p>
+                  <p>Затем можно объединить слои Ctrl+E</p>
+                  <p>Добавить новый слой ниже слоя с изображением</p>
+                  <p><img src="/wp-content/uploads/2016/01/221.jpg" alt="22" loading="lazy" decoding="async"></p>
+                  <p>В слое с изображением добавить эффекты наложения</p>
+                  <p><img src="/wp-content/uploads/2016/01/23.jpg" alt="23" loading="lazy" decoding="async"></p>
+                  <p>Нижний слой залить фоном переднего плана, и можно применить фильтр &lt;Эффекты освещения&gt;.</p>
+                  <p>Или любой другой, поиграться – что больше всего будет по душе.</p>
+                  <p><img src="/wp-content/uploads/2016/01/24.jpg" alt="24" loading="lazy" decoding="async"></p>
+                  <p>Меняя прозрачность слоя, применяя маски  можно добиться различных эффектов.</p>
+                  <p><img src="/wp-content/uploads/2016/01/25.jpg" alt="25" loading="lazy" decoding="async"></p>
+
+                  <h2><strong>Способ 7.  Делаем прозрачную рамку в фотошоп.</strong></h2>
+                  <p>Открываем изображение, дублируем три раза фоновый слой – нажимая три раза сочетания клавиш Ctrl+J</p>
+                  <p>Два верхних слоя отключаем, нажимая на значок глаза напротив слоя. И сразу переименуем слои, чтобы не путаться.</p>
+                  <p><img src="/wp-content/uploads/2016/01/26.jpg" alt="26" loading="lazy" decoding="async"></p>
+                  <p>Находясь на слое 1 идем в &lt;Фильтр&gt;-&lt;Размытие&gt;-&lt;Размытие по Гауссу&gt;.</p>
+                  <p><img src="/wp-content/uploads/2016/01/27.jpg" alt="27" loading="lazy" decoding="async"></p>
+                  <p>Размываем изображение</p>
+                  <p><img src="/wp-content/uploads/2016/01/28.jpg" alt="28" loading="lazy" decoding="async"></p>
+                  <p>Добавим шум. Идем в &lt;Фильтр&gt;-&lt;Шум&gt;-&lt;Добавить шум&gt;</p>
+                  <p><img src="/wp-content/uploads/2016/01/29.jpg" alt="29" loading="lazy" decoding="async"></p>
+
+                  <p><img src="/wp-content/uploads/2016/01/30.jpg" alt="30" loading="lazy" decoding="async"></p>
+                  <p>Все в том же Слое 1 вызываем параметры наложения слоев</p>
+                  <p><img src="/wp-content/uploads/2016/01/311.jpg" alt="31" loading="lazy" decoding="async"></p>
+                  <p>Выбираем обводку:</p>
+                  <p><img src="/wp-content/uploads/2016/01/32.jpg" alt="32" loading="lazy" decoding="async"></p>
+                  <p>Включаем видимость слоев, и на активном верхнем слое уже знакомым способом создаем маски в фотошоп: кликая между Слоем 2 и Слоем 3 при нажатой клавише Alt.</p>
+                  <p><img src="/wp-content/uploads/2016/01/33.jpg" alt="33" loading="lazy" decoding="async"></p>
+                  <p>На Слое 2 вызываем свободное трансформирование Ctrl+T, удерживая клавишу Shift, уменьшаем изображение.</p>
+                  <p>В слое 2 вызываем параметры наложения слоев, выставляем примерно такие значения:</p>
+                  <p><img src="/wp-content/uploads/2016/01/34.jpg" alt="34" loading="lazy" decoding="async"> <img src="/wp-content/uploads/2016/01/35.jpg" alt="35" loading="lazy" decoding="async"> <img src="/wp-content/uploads/2016/01/36.jpg" alt="36" loading="lazy" decoding="async"> <img src="/wp-content/uploads/2016/01/37.jpg" alt="37" loading="lazy" decoding="async"></p>
+                  <p>Получили вот такую славную рамочку:</p>
+                  <p><img src="/wp-content/uploads/2016/01/38.jpg" alt="38" loading="lazy" decoding="async"></p>
+                  <p>Не бойтесь экспериментировать, включайте свою фантазию, и у вас обязательно все получится!</p>
+                  <p>Удачи в творчестве и в жизни!</p>
+                  <div>
+                    <div id="post-ratings-7694">
+                       <em>Оценка: <strong>0,00</strong> (голосов: <strong>0</strong>)</em>
+                    </div>
+                    <div id="post-ratings-7694-loading">
+                      <img src="/wp-content/plugins/wp-postratings/images/loading.gif" alt="" loading="lazy" decoding="async"> Загрузка...
+                    </div>
+                  </div>
+
+                  <div>
+
+
+                    Вы можете поддержать наш проект, поделившись понравившейся статьей!
+                  </div>
+                  <div>
+                    Вы даже себе не представляете, как нам будет приятно ;-)
+                  </div>
+
+                  <div>
+                    Собранные средства пойдут на оплату аренды сервера, трудов переводчиков и копирайтеров. Чтоб мы могли и дальше радовать вас новыми, интересными, познавательными статьями и уроками!
+                  </div>
+
+                </div>
+                </article></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a></aside></div><footer>Про фото PRO</footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>
