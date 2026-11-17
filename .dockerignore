@@ -3,3 +3,6 @@
 !site/**
 !nginx.conf
 !Dockerfile
+!search/package.json
+!search/package-lock.json
+!search/build.mjs
