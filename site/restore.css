@@ -11,3 +11,13 @@
 .archive-links a,.pages a{display:block;color:#a52815;border:1px solid #ddd;border-radius:3px;padding:.36rem .65rem}
 .pages a[aria-current=page]{background:#333;color:white}
 @media(max-width:720px){nav a{font-size:15px}.brand img{height:32px}.brand{font-size:24px}}
+/*seo*/
+.breadcrumbs{font-size:14px;color:#666;margin:0 0 12px}.breadcrumbs a{text-decoration:none}.breadcrumbs span{color:#333}
+.lead{font-size:18px;line-height:1.55;background:#f6f3ee;border-left:4px solid #be280e;padding:.7rem 1rem;margin:1rem 0}
+.related{margin-top:2rem;padding:1rem 1.2rem;background:#f6f3ee;border-radius:4px}.related h2{margin-top:0}.related ul{margin:.4rem 0 .8rem;padding-left:1.2rem}.related li{margin:.3rem 0}
+.extra table,.tool table{width:100%;border-collapse:collapse;display:block;overflow:auto;margin:1rem 0}.extra th,.extra td,.tool th,.tool td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left;vertical-align:top}.extra th,.tool th{background:#f1f1f1}
+.faq h3{font-size:17px;margin:1.1rem 0 .3rem}.faq p{margin:.2rem 0}
+.tool-box{background:#f6f3ee;border:1px solid #e3dccf;border-radius:6px;padding:1rem;margin:1rem 0}.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.tool-grid label{display:block;font-weight:bold;font-size:14px}.tool-grid select{display:block;width:100%;margin-top:4px;padding:.45rem;font-size:16px}
+.tool-res{margin-top:1rem;font-size:17px}.tool-res strong{color:#be280e}
+footer a{color:#fff}
+#materials-list small{color:#777}

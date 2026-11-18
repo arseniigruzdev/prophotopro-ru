@@ -3,3 +3,11 @@
 Статьи и советы о фотографии.
 
 https://prophotopro.ru/sitemap.xml
+
+## Разделы
+
+- [Все материалы](https://prophotopro.ru/materials): каталог статей и уроков
+- [Калькулятор экспозиции](https://prophotopro.ru/instrumenty/kalkulyator-ekspozicii): подбор эквивалентных пар выдержки, диафрагмы и ISO
+- [Уроки](https://prophotopro.ru/archives/category/uroki)
+- [Идеи фотосессий](https://prophotopro.ru/archives/category/idei-fotosessiy)
+- [Техника и оборудование](https://prophotopro.ru/archives/category/9/texnika-i-oborudovanie)
