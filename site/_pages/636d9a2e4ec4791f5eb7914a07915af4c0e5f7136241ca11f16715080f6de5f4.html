@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Как фотографировать на смартфон правильно — Про фото PRO</title><meta content="Восемь практических советов по съёмке на смартфон. Как работать со светом, избежать потери качества при приближении и улучшить кадр после съёмки." name="description"/><link href="https://prophotopro.ru/archives/4485" rel="canonical"/><link href="/restore.css?v=20261119-seo" rel="stylesheet"/><link href="/favicon.ico" rel="icon"/><script data-domains="prophotopro.ru,www.prophotopro.ru" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" defer="" src="/dist/d2/framework.5d7cd080.js"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script><!--seo--><meta content="ru_RU" property="og:locale"/><meta content="Про фото PRO" property="og:site_name"/><meta content="article" property="og:type"/><meta content="Как фотографировать на смартфон правильно — Про фото PRO" property="og:title"/><meta content="Восемь практических советов по съёмке на смартфон. Как работать со светом, избежать потери качества при приближении и улучшить кадр после съёмки." property="og:description"/><meta content="https://prophotopro.ru/archives/4485" property="og:url"/><meta content="https://prophotopro.ru/og-default.jpg" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="summary_large_image" name="twitter:card"/><meta content="Как фотографировать на смартфон правильно — Про фото PRO" name="twitter:title"/><meta content="Восемь практических советов по съёмке на смартфон. Как работать со светом, избежать потери качества при приближении и улучшить кадр после съёмки." name="twitter:description"/><meta content="https://prophotopro.ru/og-default.jpg" name="twitter:image"/><!--/seo--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Как фотографировать на смартфон правильно", "description": "Восемь практических советов по съёмке на смартфон. Как работать со светом, избежать потери качества при приближении и улучшить кадр после съёмки.", "dateModified": "2026-11-30", "mainEntityOfPage": "https://prophotopro.ru/archives/4485", "publisher": {"@type": "Organization", "name": "Про фото PRO"}, "image": "https://prophotopro.ru/og-default.jpg"}</script></head><body><header><div class="wrap"><a class="brand" href="/"><img alt="Про фото PRO" height="48" src="/wp-content/uploads/2016/03/ghj.png" width="152"/></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></div></nav><div class="wrap layout"><main id="main">
+<div aria-label="Хлебные крошки" class="breadcrumbs" role="navigation"><a href="/">Главная</a> › <a href="/archives/category/9/poleznyie-sovetyi">Полезные советы</a> › <span aria-current="page">Как фотографировать на смартфон правильно</span></div>
+<article><h1>Как фотографировать на смартфон правильно</h1><p class="date">Обновлено: <time datetime="2026-11-30">2026-11-30</time></p>
+<div class="post-content"> <p>А вы фотографируете на свой смартфон? Хорошо получается?</p> <p>Мир наш полон цифровых технологий и уже в каждом мобильном телефоне встроены достаточно крутые объективы, которые позволяют на сегодняшний день получить картинку не хуже, чем в том же компактном цифровом фотоаппарате. Идея написания такого поста возникла, потому что многие сейчас предпочитают телефон в качестве основного фотоаппарата. Некоторые, как выяснилось в комментариях к одному из постов, покупают смартфоны как раз для того, чтобы фотографировать свои путешествия. Отсюда, собственно и возникло желание разобраться в том, как фотографировать на смартфон. Так давайте разберемся в том, что можно выжать из нашего «карманного друга».</p> <p>Начинаем фотографировать на смартфон правильно.<br/> Советы, которые вы прочитаете ниже, подойдут каждому, абсолютно каждому. Потому что не фоткает на смартфон, только лишь ленивый. Ну и человек, который так и не смог шагнуть в ногу с новыми технологиями и остался с мобильником 90х годов. Ребята, вас никто не осуждает. Порой мне интересно фотографировать человека со стареньким телефончиком, снимки очень атмосферные получаются.</p> <h2>Совет 1</h2> <p>Чтобы избежать любого искажения картинки никогда не пользуйтесь Зумом на камере смартфона. Любое, малейшее использование приближения может привести к глобальному ухудшению качества картинки. Если вы хотите сфотографировать на смартфон какой-либо объект, то целесообразно будет подойти к нему ближе. Ну а если нет возможности подойти ближе, сфотографируйте без зума, в конце то концов можно просто снимок кадрировать и вырезать тот фрагмент, который нам важен. Ну и если объект к вам расположен ближе, то вы сможете получить более качественную детализацию данного объекта на снимке.</p> <h2>Совет 2</h2> <p>Данный пункт, собственно, не обязателен, но стоит упомянуть. Нужно следить за объективом на смартфоне. Не царапать, хотя это не совсем важно, в будущем планирую провести кое-какой эксперимент, как раз для «чистюль». Ну в общем, за смартфоном следите. Любая пыль может сыграть плохую шутку, это же телефон.</p> <h2>Совет 3</h2> <p>Не пренебрегайте несколькими кадрами. Сфотографируйте на смартфон несколько раз нужный вам объект. Дело в том, что при каждом нажатии на кнопку спуск вы можете получить принципиально по-разному проэкспонированные кадры. Из нескольких выбрать лучшее проще, чем принять тот результат, который вышел. Уж он не всегда бывает идеален, поверьте мне!</p> <h2>Совет 4</h2> <p>Вся проблема смартфонов заключается в том, что он плохо снимает при малой освещенности. Поэтому стоит этот момент учесть. Конечно, если вы идете в музей, но нужно будет позаботиться о вспышке, правда она не совсем идеальна, но все же. Ну и при супер ярком солнце и в тени вы не получите хорошо проэкспонированных снимков. Такова физика устройства.</p> <h2>Совет 5</h2> <p>Самый важный совет, идите в настройки и выставите все параметры на самые высокие. Ну и что, что это будет занимать больше места, зато будет лучше качество. А что сегодня важно? Экономия физического пространства на смартфоне или качество вашего снимка?</p> <h2>Совет 6</h2> <p>Многие пренебрегают различными творческими режимами. А зря, вы любитель или даже нет, просто хотите получить интересный снимок. Так в чем проблема? Найдите эти режимы и фотографируйте на смартфон как вашей душе угодно. К примеру, ночью нужно фоткать в режиме «ночная съемка», которая позволит вам получить лучший вариант снимка, при увеличении значения ISO.</p> <h2>Совет 7</h2> <p>Ну а если вы со своим смартфоном хотите войти в круги любителей фотографии, то смело устанавливайте себе фотошоп, лайтрум и редактируйте снимки как вам удобно. Зачастую даже с самого плохого по качеству снимка можно выжать максимум творческой работы. Все зависит от желания, навыков и умения.</p> <h2>Совет 8</h2> <p>Заключительный совет может заключаться только в практике, практике и еще раз практике. Конечно, при условии, что вы хотите научиться фотографировать на смартфон лучше, чем есть на данный момент. Все возможно. Также вам стоит поинтересоваться литературой по теме, где вы сможете понять принцип работы техники, понять что такое экспозиция, композиция, ИСО, диафрагма, выдержка и многое другое. Вы же понимаете, что никакая самая дорогая фотокамера не сможет превратить вас в профессионального фотографа, поэтому дерзайте. Главное обучение, терпение и практика.</p> <p><strong>Заключение.</strong><br/> В заключении хотелось бы сказать, что на данный момент многие люди отказываются от цифровых фотоаппаратов, потому что на рынке уже присутствуют модели смартфоном с 3D камерой, я такую видел и снимал. Крутая штука, но дороговата. Так что, прежде чем остановить свой первый выбор на дорогой камере, подумайте, может вам подойдет просто смартфон с крутой камерой и вы сможете круто фотографировать на смартфон?</p>  Вы нашли что искали? Вам понравилась статья? Вы можете отблагодарить нас, поддержав наш проект материально, нажав кнопку СПАСИБО! Даже пожертвование в 1 рубль поможет в развитии.    Или поделиться статьей с друзьями в вашей любимой социальной сети.Заранее спасибо!    ВконтактеFacebookTwitterМой мирОдноклассникиGoogle+Рейтинг: 0 +999999 <h3>Автор: Admin</h3>не в сети уже 1 дн.<i></i>Публикация </div></article>
+<section class="related"><h2>Похожие материалы</h2><ul><li><a href="/archives/4569">9 советов по съёмке на смартфон</a></li><li><a href="/archives/1186">Советы начинающему фотографу</a></li><li><a href="/archives/9805">Полезные правила для фотографа</a></li></ul><p>Все материалы рубрики: <a href="/archives/category/9/poleznyie-sovetyi">Полезные советы</a> · <a href="/materials">весь каталог</a></p></section>
+</main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" maxlength="100" name="s" required=""/><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></aside></div><footer>Про фото PRO · <a href="/materials">Все материалы</a> · <a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a> · <a href="/sitemap.xml">Карта сайта</a></footer><script defer="" src="/search.js?v=20261114-full"></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>
