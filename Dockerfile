@@ -5,9 +5,13 @@ RUN cd search && npm ci --no-audit --no-fund
 COPY search/build.mjs search/
 COPY nginx.conf ./
 COPY site/ ./site/
+# отложенные публикации: включаются в образ, только когда наступила их дата (tools/scheduled.mjs)
+COPY tools/scheduled.mjs tools/
+COPY scheduled/ ./scheduled/
+RUN node tools/scheduled.mjs nginx.conf site scheduled
 RUN node search/build.mjs nginx.conf site /w/pagefind
 
 FROM mirror.gcr.io/library/nginx:alpine
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-COPY site/ /usr/share/nginx/html/
+COPY --from=search /w/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=search /w/site/ /usr/share/nginx/html/
 COPY --from=search /w/pagefind /usr/share/nginx/html/pagefind

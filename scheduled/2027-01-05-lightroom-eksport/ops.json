@@ -1,0 +1,27 @@
+{
+ "publishAt": "2027-01-05T00:00:00+03:00",
+ "url": "/archives/lightroom-eksport-foto",
+ "page": "page.html",
+ "edits": [
+  {
+   "file": "site/_pages/bffe596ba597fc9d734fbbe95090d32bcfaa6af499ed0d4a752f951e06946fe1.html",
+   "find": "<h1>Lightroom</h1><div class=\"cards\">",
+   "replace": "<h1>Lightroom</h1><div class=\"cards\"><article class=\"card\"><a href=\"/archives/lightroom-eksport-foto\" tabindex=\"-1\" aria-hidden=\"true\"><img src=\"/assets/kako/lightroom-eksport-cover.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></a><h2><a href=\"/archives/lightroom-eksport-foto\">Как сохранить фото в Lightroom Classic: настройки экспорта</a></h2><p>Формат, цвет, размер, резкость и метаданные при экспорте для соцсетей, печати и клиента.</p></article>"
+  },
+  {
+   "file": "site/_pages/05cdba68b638162ba795b74a4e70c77655df079698f8dedcbf06736b0eb8b236.html",
+   "find": "<a href=\"/archives/category/uroki/uroki-pro/lightroom\">Lightroom</a> <small>(2)</small></h2><ul>",
+   "replace": "<a href=\"/archives/category/uroki/uroki-pro/lightroom\">Lightroom</a> <small>(3)</small></h2><ul><li><a href=\"/archives/lightroom-eksport-foto\">Как сохранить фото в Lightroom Classic: настройки экспорта</a></li>"
+  },
+  {
+   "file": "site/sitemap.xml",
+   "find": "<url><loc>https://prophotopro.ru/</loc></url>",
+   "replace": "<url><loc>https://prophotopro.ru/</loc></url><url><loc>https://prophotopro.ru/archives/lightroom-eksport-foto</loc><lastmod>2027-01-05</lastmod></url>"
+  },
+  {
+   "file": "site/llms-full.txt",
+   "find": "- [Небольшая подборка полезностей, которые помогут Вам при работе в Lightroom]",
+   "replace": "- [Как сохранить фото в Lightroom Classic: настройки экспорта](https://prophotopro.ru/archives/lightroom-eksport-foto)\n- [Небольшая подборка полезностей, которые помогут Вам при работе в Lightroom]"
+  }
+ ]
+}

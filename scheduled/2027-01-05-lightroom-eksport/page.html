@@ -1,0 +1,109 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Как сохранить фото в Lightroom Classic: настройки экспорта — Про фото PRO</title><meta name="description" content="Как сохранить фото в Lightroom Classic: формат, цветовое пространство, размер, резкость и метаданные при экспорте для соцсетей, печати и клиента. Пресеты экспорта."><link rel="canonical" href="https://prophotopro.ru/archives/lightroom-eksport-foto"><link rel="stylesheet" href="/restore.css?v=20261119-seo"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script><!--seo--><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Про фото PRO"><meta property="og:type" content="article"><meta property="og:title" content="Как сохранить фото в Lightroom Classic: настройки экспорта"><meta property="og:description" content="Как сохранить фото в Lightroom Classic: формат, цветовое пространство, размер, резкость и метаданные при экспорте для соцсетей, печати и клиента. Пресеты экспорта."><meta property="og:url" content="https://prophotopro.ru/archives/lightroom-eksport-foto"><meta property="og:image" content="https://prophotopro.ru/assets/kako/lightroom-eksport-cover.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Как сохранить фото в Lightroom Classic: настройки экспорта"><meta name="twitter:description" content="Как сохранить фото в Lightroom Classic: формат, цветовое пространство, размер, резкость и метаданные при экспорте для соцсетей, печати и клиента. Пресеты экспорта."><meta name="twitter:image" content="https://prophotopro.ru/assets/kako/lightroom-eksport-cover.webp"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://prophotopro.ru/"}, {"@type": "ListItem", "position": 2, "name": "Lightroom", "item": "https://prophotopro.ru/archives/category/uroki/uroki-pro/lightroom"}, {"@type": "ListItem", "position": 3, "name": "Как сохранить фото в Lightroom Classic: настройки экспорта", "item": "https://prophotopro.ru/archives/lightroom-eksport-foto"}]}, {"@type": "Article", "headline": "Как сохранить фото в Lightroom Classic: настройки экспорта", "description": "Как сохранить фото в Lightroom Classic: формат, цветовое пространство, размер, резкость и метаданные при экспорте для соцсетей, печати и клиента. Пресеты экспорта.", "image": ["https://prophotopro.ru/assets/kako/lightroom-eksport-cover.webp"], "datePublished": "2027-01-05", "dateModified": "2027-01-05", "mainEntityOfPage": "https://prophotopro.ru/archives/lightroom-eksport-foto", "inLanguage": "ru", "author": {"@type": "Organization", "name": "Про фото PRO", "url": "https://prophotopro.ru/"}, "publisher": {"@type": "Organization", "@id": "https://prophotopro.ru/#org", "name": "Про фото PRO", "url": "https://prophotopro.ru/", "logo": {"@type": "ImageObject", "url": "https://prophotopro.ru/wp-content/uploads/2016/03/ghj.png"}}}]}</script><!--/seo--></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></div></nav><div class="wrap layout"><main id="main"><div class="breadcrumbs" role="navigation" aria-label="Хлебные крошки"><a href="/">Главная</a> › <a href="/archives/category/uroki/uroki-pro/lightroom">Lightroom</a> › <span aria-current="page">Как сохранить фото в Lightroom Classic: настройки экспорта</span></div><article class="entry"><h1>Как сохранить фото в Lightroom Classic: настройки экспорта</h1><p class="date">Опубликовано <time datetime="2027-01-05">05.01.2027</time></p><div><p>Обработанный в Lightroom Classic снимок существует только внутри каталога: программа хранит исходный файл и список правок к нему. Чтобы получить готовую фотографию для соцсети, печати или заказчика, её нужно экспортировать. От настроек экспорта зависит, будет ли кадр резким и с правильными цветами или выйдет мыльным, тусклым и тяжёлым. Разберём окно экспорта по порядку и соберём готовые настройки под три типичные задачи.</p>
+<img src="/assets/kako/lightroom-eksport-cover.webp" width="1200" height="630" alt="Настройки экспорта в Lightroom Classic: формат, цветовое пространство, размер, резкость, метаданные" loading="lazy">
+<h2>Как открыть окно экспорта</h2>
+<p>Выделите в модуле Library один или несколько снимков и выберите <b>File → Export</b> или нажмите <b>Ctrl+Shift+E</b> (на Mac — Cmd+Shift+E). Если вы уже экспортировали фото и хотите повторить те же настройки, удобнее <b>File → Export with Previous</b>: окно не откроется, файлы сразу сохранятся с прошлыми параметрами.</p>
+<p>В верхней строке окна, в списке Export To, по умолчанию выбран жёсткий диск. Ниже идут панели настроек: их порядок удобно запомнить, потому что сверху вниз они повторяют логику работы.</p>
+<img src="/assets/kako/lightroom-eksport-okno.webp" width="1280" height="1192" alt="Порядок панелей окна экспорта Lightroom Classic: Export Location, File Naming, File Settings, Image Sizing, Output Sharpening, Metadata, Watermarking, Post-Processing" loading="lazy">
+<h2>Куда и под каким именем</h2>
+<p>В панели <b>Export Location</b> выберите папку. Флажок Put in Subfolder создаст внутри неё подпапку — удобно называть её по съёмке или заказчику. Отдельно задаётся, что делать, если файл с таким именем уже есть: спросить, дать новое имя, пропустить или перезаписать без предупреждения. Последний вариант лучше не выбирать, чтобы случайно не затереть прошлую выгрузку.</p>
+<p>В <b>File Naming</b> задаётся шаблон имени. Для клиента удобен вариант «название съёмки + порядковый номер»: файлы встанут по порядку в любой программе.</p>
+<h2>Формат, качество и цвет</h2>
+<p>Самая важная панель — <b>File Settings</b>. В списке Image Format доступны JPEG, JPEG XL, AVIF, PSD, TIFF, PNG, DNG и Original.</p>
+<ul>
+<li><b>JPEG</b> — универсальный выбор для соцсетей, сайтов, мессенджеров и передачи клиенту. Качество задаётся ползунком Quality от 0 до 100. Для отправки клиенту и печати ставьте высокое значение, для публикации в интернете можно немного снизить, заметной разницы на экране обычно нет.</li>
+<li><b>TIFF</b> — для печати и дальнейшей работы в Photoshop: без потерь, с выбором глубины цвета 8 или 16 бит и сжатием ZIP или LZW.</li>
+<li><b>JPEG XL и AVIF</b> — новые форматы с хорошим сжатием. Сама Adobe предупреждает, что их поддержка в программах и на платформах пока ограничена, поэтому клиенту лучше отдавать JPEG.</li>
+<li><b>DNG</b> — архивная копия raw-файла, а <b>Original</b> выгружает исходник без обработки.</li>
+</ul>
+<p><b>Color Space</b> — цветовое пространство. Для экранов и интернета выбирайте <b>sRGB</b>: если отправить в сеть файл в AdobeRGB или ProPhoto RGB, многие программы и сайты покажут его блёклым. AdobeRGB и ProPhoto RGB нужны, когда фото пойдёт в печать или на дальнейшую обработку и лаборатория или типография прямо просит такой профиль.</p>
+<p>Флажок <b>Limit File Size To</b> (только для JPEG) ограничивает вес файла. Он пригодится, если площадка не принимает файлы тяжелее определённого размера: Lightroom сам подберёт сжатие.</p>
+<h2>Размер и разрешение</h2>
+<p>В панели <b>Image Sizing</b> отметьте Resize to Fit и выберите, что ограничивать. Для соцсетей удобнее всего <b>Long Edge</b> — длинная сторона в пикселях, вторая посчитается по пропорциям кадра. Флажок Don't Enlarge не даст программе растянуть маленький кадр. Значение длинной стороны берите из требований конкретной площадки.</p>
+<p>Поле <b>Resolution</b> важно только для печати. Для струйной печати Adobe называет подходящим диапазон от 180 до 480 ppi, а для фотолаборатории и офсета требования лучше уточнить у исполнителя. Для экрана это число ни на что не влияет: значение имеет только размер в пикселях.</p>
+<h2>Резкость при выводе</h2>
+<p>Уменьшенный кадр часто выглядит мягче, чем на экране в Lightroom. Поэтому в панели <b>Output Sharpening</b> включите Sharpen For и выберите носитель: <b>Screen</b> для экрана, <b>Matte Paper</b> или <b>Glossy Paper</b> для печати на матовой или глянцевой бумаге. Силу (Amount) в большинстве случаев оставляют на Standard. Эта резкость добавляется к той, что вы уже настроили при обработке в модуле Develop. Ещё несколько полезных приёмов работы с программой собрано в <a href="/archives/7870">подборке советов по Lightroom</a>.</p>
+<img src="/assets/kako/lightroom-eksport-scenarii.webp" width="1280" height="994" alt="Таблица настроек экспорта Lightroom для соцсетей, печати и передачи клиенту" loading="lazy">
+<h2>Метаданные и водяной знак</h2>
+<p>В панели <b>Metadata</b> решите, что оставить в файле. Варианты: только авторские права (Copyright Only), авторские права и контакты, все данные кроме сведений о камере и все данные целиком. Флажок <b>Remove Location Info</b> удаляет GPS-координаты — его стоит включать для снимков, которые уходят в открытый доступ, особенно если вы снимали дома или у клиента.</p>
+<p>В панели <b>Watermarking</b> можно добавить водяной знак: простой (из поля Copyright в метаданных) или собственный, созданный в редакторе водяных знаков. Для портфолио в сети это разумная защита, а клиенту обычно отдают снимки без знака.</p>
+<h2>Сохраните настройки как пресет</h2>
+<p>Чтобы не выставлять всё заново, сохраните набор как пресет: кнопка <b>Add</b> в левой нижней части окна экспорта. Удобно завести три пресета: «Соцсети», «Печать» и «Клиенту» — тогда экспорт будет занимать пару кликов. Пресеты экспорта не связаны с пресетами обработки, которые меняют цвет и тон снимка: о таких наборах можно почитать в разделе <a href="/actions/">экшенов и пресетов</a>.</p>
+<h2>Частые ошибки</h2>
+<ul>
+<li><b>Блёклые цвета в соцсети</b> — файл выгружен не в sRGB.</li>
+<li><b>Мыльный кадр после публикации</b> — фото уменьшено без резкости при выводе или площадка пережала слишком большой файл. Экспортируйте сразу в нужном размере.</li>
+<li><b>Огромные файлы для отправки</b> — выставлен полный размер и максимальное качество там, где хватило бы уменьшенной копии.</li>
+<li><b>Не те снимки</b> — экспортируются только выделенные кадры. Перед экспортом проверьте выделение в ленте.</li>
+</ul>
+<p>Больше уроков по программе собрано в рубрике <a href="/archives/category/uroki/uroki-pro/lightroom">Lightroom</a>. Если правильная экспозиция кадра ещё вызывает вопросы, пригодится <a href="/instrumenty/kalkulyator-ekspozicii">калькулятор экспозиции</a>: чем точнее снят исходник, тем меньше приходится вытягивать при обработке.</p>
+<h2>Если Lightroom ещё не установлен</h2>
+<p>Lightroom Classic распространяется по подписке Adobe, бесплатной версии у него нет, только пробный период. Купить подписку напрямую из России сейчас нельзя: Adobe прекратила продажи в стране, и российские карты к оплате не принимаются. Рабочие способы оформить подписку собраны <a href="https://xn----7sbb6agbixj6ab4j.xn--p1ai/lightroom/">в этой инструкции</a>. Перед оплатой выберите план, в который входит именно Lightroom Classic, а не только облачный Lightroom: у них разный набор функций и разное хранение снимков.</p></div></article><section class="related"><h2>Похожие материалы</h2><ul><li><a href="/archives/7870">Небольшая подборка полезностей, которые помогут Вам при работе в Lightroom</a></li><li><a href="/archives/7509">Обработка за 30 секунд! 4 рабочих метода для новичков</a></li><li><a href="/archives/8733">Обработка в Лайтрум до 1 минуты</a></li></ul></section></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></aside></div><footer>Про фото PRO · <a href="/materials">Все материалы</a> · <a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a> · <a href="/sitemap.xml">Карта сайта</a></footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>
