@@ -9,6 +9,8 @@ COPY site/ ./site/
 COPY tools/scheduled.mjs tools/
 COPY scheduled/ ./scheduled/
 RUN node tools/scheduled.mjs nginx.conf site scheduled
+COPY tools/preview.mjs tools/
+RUN node tools/preview.mjs
 RUN node search/build.mjs nginx.conf site /w/pagefind
 
 FROM mirror.gcr.io/library/nginx:alpine

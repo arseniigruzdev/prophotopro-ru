@@ -7,5 +7,6 @@
 !search/package-lock.json
 !search/build.mjs
 !tools/scheduled.mjs
+!tools/preview.mjs
 !scheduled/
 !scheduled/**
