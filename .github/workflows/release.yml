@@ -1,0 +1,26 @@
+# Собирает сайт и кладёт готовые файлы в ветку release, из неё Coolify выкладывает сайт без сборки.
+name: release
+on:
+  push:
+    branches: [main]
+  schedule:       # отложенные статьи: выходят в сборку, когда наступила дата
+    - cron: '17 21 * * *'   # 00:17 МСК
+    - cron: '41 1 * * *'    # 04:41 МСК, запасной запуск
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/release.sh
