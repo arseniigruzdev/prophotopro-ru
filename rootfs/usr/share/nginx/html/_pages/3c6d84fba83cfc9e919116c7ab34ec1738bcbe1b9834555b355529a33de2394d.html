@@ -1,0 +1,106 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ — Про фото PRO</title><meta name="description" content="Скорость затвора – это то же самое, что и выдержка. Это очень интересный инструмент, который позволяет контролировать размытие и создавать интересные эффекты…"><link rel="canonical" href="https://prophotopro.ru/archives/2070"><link rel="stylesheet" href="/restore.css?v=20261119-seo"><link rel="icon" href="/favicon.ico"><script defer src="/dist/d2/framework.5d7cd080.js" data-host-url="/dist/d2" data-website-id="92b4112a-b3a0-4be9-850b-be06eb267604" data-domains="prophotopro.ru,www.prophotopro.ru"></script><script>window.setTimeout(function(){var attempts=0;function sendEngagement(){if(window.umami&&typeof window.umami.track==='function'){window.umami.track('engaged-15-seconds',{seconds:15});return}attempts+=1;if(attempts<10)window.setTimeout(sendEngagement,500)}sendEngagement()},15000);</script><script>
+(function () {
+  function withUmami(fn, tries) {
+    if (window.umami && window.umami.track) return fn();
+    if ((tries || 0) < 20) setTimeout(function () { withUmami(fn, (tries || 0) + 1); }, 500);
+  }
+  function bare(host) { return host.replace(/^www\./, ''); }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (_) { return; }
+    if (!/^https?:$/.test(u.protocol) || bare(u.hostname) === bare(location.hostname)) return;
+    withUmami(function () { window.umami.track('outbound', { url: u.href.slice(0, 500), domain: u.hostname }); });
+  }, true);
+
+  var KEY = 'sp_engaged';
+  try { if (sessionStorage.getItem(KEY) === '1') return; } catch (_) {}
+  var interacted = false, visibleMs = 0, last = Date.now();
+  ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'].forEach(function (type) {
+    addEventListener(type, function () { interacted = true; }, { passive: true, once: true });
+  });
+  var timer = setInterval(function () {
+    var now = Date.now();
+    if (document.visibilityState === 'visible') visibleMs += now - last;
+    last = now;
+    if (interacted && visibleMs >= 10000) {
+      clearInterval(timer);
+      withUmami(function () {
+        window.umami.track('engaged');
+        try { sessionStorage.setItem(KEY, '1'); } catch (_) {}
+      });
+    }
+  }, 1000);
+  setTimeout(function () { clearInterval(timer); }, 30 * 60 * 1000);
+})();
+</script><!--seo--><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Про фото PRO"><meta property="og:type" content="article"><meta property="og:title" content="КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ — Про фото PRO"><meta property="og:description" content="Скорость затвора – это то же самое, что и выдержка. Это очень интересный инструмент, который позволяет контролировать размытие и создавать интересные эффекты…"><meta property="og:url" content="https://prophotopro.ru/archives/2070"><meta property="og:image" content="https://prophotopro.ru/og-default.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ — Про фото PRO"><meta name="twitter:description" content="Скорость затвора – это то же самое, что и выдержка. Это очень интересный инструмент, который позволяет контролировать размытие и создавать интересные эффекты…"><meta name="twitter:image" content="https://prophotopro.ru/og-default.jpg"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://prophotopro.ru/"},{"@type":"ListItem","position":2,"name":"Начальный курс","item":"https://prophotopro.ru/archives/category/uroki-3/nachalnyiy-kurs"},{"@type":"ListItem","position":3,"name":"КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ","item":"https://prophotopro.ru/archives/2070"}]},{"@type":"Article","headline":"КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ","image":["https://prophotopro.ru/og-default.jpg"],"dateModified":"2026-10-01","mainEntityOfPage":"https://prophotopro.ru/archives/2070","inLanguage":"ru","author":{"@type":"Organization","name":"Про фото PRO","url":"https://prophotopro.ru/"},"publisher":{"@type":"Organization","@id":"https://prophotopro.ru/#org","name":"Про фото PRO","url":"https://prophotopro.ru/","logo":{"@type":"ImageObject","url":"https://prophotopro.ru/wp-content/uploads/2016/03/ghj.png"}}}]}</script><!--/seo--><meta name="robots" content="max-image-preview:large"></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/wp-content/uploads/2016/03/ghj.png" width="152" height="48" alt="Про фото PRO"></a><p>Будь PROфессионалом!</p></div></header><nav aria-label="Основное меню"><div class="wrap"><a href="/">Главная</a><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></div></nav><div class="wrap layout"><main id="main"><div class="breadcrumbs" role="navigation" aria-label="Хлебные крошки"><a href="/">Главная</a> › <a href="/archives/category/uroki-3/nachalnyiy-kurs">Начальный курс</a> › <span aria-current="page">КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ</span></div><article><h1>КОРОТКАЯ И ДЛИННАЯ ВЫДЕРЖКА В ФОТОГРАФИИ</h1><p class="date">Обновлено: <time datetime="2026-10-01">2026-10-01</time></p><div class="post-content">
+<h1></h1>
+<p>Скорость затвора – это то же самое, что и выдержка. Это очень интересный инструмент, который позволяет контролировать размытие и создавать интересные эффекты. Любому, даже начинающему фотографу очень важно научиться работать с выдержкой.</p>
+<p>Казалось бы, в фотографии нужно сосредотачиваться на творчестве, а не на технических нюансах, но это не так. Именно знание технических особенностей позволит получать отличные снимки, а выдержка – это творческий инструмент, который, к тому же, влияет на качество фотографии.</p>
+<p>Выдержка (скорость затвора), вместе с диафрагмой и ISO – это три главных инструмента, которые определяют экспозицию. Эти параметры также влияют на резкость снимка и позволяют получать различные творческие эффекты.</p>
+<p>Выдержка – это очень полезный инструмент. Научившись работать с ней, можно получать потрясающие снимки.</p>
+<p>Что такое выдержка или скорость затвора?</p>
+<p>Перед матрицей фотоаппарата располагается затвор, который преграждает попадание света на светочувствительный сенсор. Во время съемки этот затвор открывается, свет попадает на сенсор и затвор снова закрывается. Выдержка определяет, насколько долго затвор будет оставаться открытым.</p>
+<p>Высокая скорость затвора означает, что он будет очень быстро открываться и закрываться. Выдержка получается при этом короткой, так как он открыт не долго. Малая скорость затвора говорит о том, что затвор будет долго открыт, а следовательно выдержка будет длительной.</p>
+<p>Измерение выдержки?</p>
+<p>Длительность выдержки считается в секундах. К примеру, 1/100 означает, сто затвор будет открыт 1/100 долю секунды или 0,01 секунды. У многих фотоаппаратов имеется широкий диапазон выдержки. Чаще всего она варьируется от 1/2000 до 30 секунд. Выдержка бывает и длиннее и короче. Большинство зеркальных фотоаппаратов оснащены режимом “Bulb”. В этом режиме затвор будет открыт столько времени, сколько нужно.</p>
+<p>Как выбрать оптимальную выдержку?</p>
+<p>Автоматический режим фотоаппарата может оценить условия съемки и самостоятельно подобрать выдержку. Решение автоматики может быть не всегда оптимальным. Картинка может получиться смазанной.</p>
+<p>Для того, чтобы всё контролировать самостоятельно, нужно переключиться в ручной режим, но в этом режиме нужно знать следующее:</p>
+<p>Дрожание камеры</p>
+<p>При съемке с рук, камера будет слегка трястись и двигаться. Совершенно неподвижно стоять невозможно. Если выдержка будет слишком длинной, такая тряска проявится на снимке как размытие или нерезкость.</p>
+<p>При съемке с рук, камера дрожит. Чтобы избежать размытости, нужно уменьшать выдержку или пользоваться штативом.</p>
+<p>Чтобы исключить размытость и шевеленку на снимках, нужно уменьшать выдержку. Объективы с большим фокусным расстоянием должны иметь более короткую выдержку для получения резкого снимка. Существует формула, по которой можно определить выдержку, при которой снимок отучится четким. Вы должны использовать выдержку 1сек/фр, где фр – это фокусное расстояние объектива. К примеру, если вы, фотографируя на фокусном расстоянии 200мм, то выдержка должна составлять 1/200 секунды, объектив 50мм будет давать максимально резкие снимки на выдержке 1/50сек и меньше. Таким образом, можно сделать вывод, что чем больше фокусное расстояние объектива, тем короче должна быть выдержка для получения оптимально резкого снимка.</p>
+<p>Размытие снимка при помощи увеличенной выдержки</p>
+<p>Размытие получится, если двигать камеру, в то время. когда затвор еще открыт. Таким образом, можно получать интересные снимки. К примеру, фотография движущейся машины будет передавать динамику движения. Чтобы автомобиль получился резким, а фон размытым, камеру нужно двигать вслед за машиной с такой же скоростью. Это называется съемка с проводкой. Или наоборот можно получить резкий фон и размытые движущиеся объекты.</p>
+<p>Различное значение выдержки может, как заморозить движение объектов, так и сделать его размытым. Используйте размытие для получения творческих эффектов. Фото Ондра Соукуп</p>
+<p>Чтобы избежать размытия, нужно устанавливать меньшую выдержку. Это значит, что при открытом затворе будет фиксироваться меньше движения. При достаточно короткой выдержке движение может быть вовсе заморожено.</p>
+<p>Экспозиция снимка</p>
+<p>Работая с выдержкой, стоит следить за тем, чтобы в сцене была правильно выстроена экспозиция. Выдержка должна быть такой, чтобы сделать снимок нормально освещенным. При слишком большой выдержке фотография может получиться пересвеченной (передержаной). При слишком короткой выдержке снимок может быть слишком темным (недодержанным).</p>
+<p>Правильная экспозиция достигается выбором оптимальной выдержки и настройками диафрагмы и ISO.</p>
+<p>Для регулирования экспозиции стоит пользоваться не только выдержкой, но и диафрагмой и светочувствительностью ISO.</p>
+<p>Использование творческих эффектов</p>
+<p>Длительной выдержкой можно создать интересные творческие эффекты.</p>
+<p>Длительная выдержка, до нескольких минут, может создать неповторимый вид движения толпы, текущей воды или следы от фар в темное время суток.</p>
+<p>Длительная выдержка может создать туманную воду. Этот эффект выглядит очень интересно и динамично.</p>
+<p>Короткая выдержка позволяет запечатлеть одно мгновение в движении объекта. Это может быть летящая птица или бегущий человек или брызги воды. Получить подобный снимок не просто, но научившись настраивать камеру и делать подобные кадры, результат непременно порадует вас.</p>
+<p>Очень короткая выдержка позволяет заморозить движение.</p>
+<p>Для экспериментов с выдержкой нет предела. Пробуйте фотографировать в полностью ручном режиме или в режиме приоритета выдержки. Изменяя параметры и пробуя то, что раньше не пробовали, вы достигнете интересных результатов.</p>
+<p>Самый лучший способ освоить работу выдержки, это переключить камеру в ручной режим и изменяя параметры, анализировать изменение результата. Умение работать с выдержкой позволит достичь небывалых творческих эффектов и получать отличные снимки.<br>
+Copyright by TakeFoto.ru</p>
+</div><div class="gallery" aria-label="Фотографии к статье">
+                    </div></article><!--rel--><section class="related"><h2>Похожие материалы</h2><ul><li><a href="/archives/822">Диафрагма, выдержка, светочувствительность</a></li><li><a href="/archives/1728">Как не нужно снимать людей!</a></li><li><a href="/archives/1785">Цвета на фото. Баланс белого</a></li><li><a href="/archives/1801">Что нужно для того, чтобы начать заниматься фотографией</a></li><li><a href="/archives/1807">Правила съёмки различных типов лиц и фигур.</a></li></ul><p>Все материалы рубрики: <a href="/archives/category/uroki-3/nachalnyiy-kurs">Начальный курс</a> · <a href="/materials">весь каталог</a></p></section><!--/rel--></main><aside><form action="/" method="get" role="search"><label for="search">Поиск по сайту</label><div class="search-controls"><input id="search" name="s" maxlength="100" required><button type="submit">Найти</button></div></form><h2>Разделы</h2><a href="/archives/category/uroki">Уроки</a><a href="/archives/category/9">Советы</a><a href="/archives/category/11">Фотографии</a><a href="/archives/category/9/texnika-i-oborudovanie">Техника</a><a href="/archives/category/uroki/studiya">Студия</a><a href="/actions/">Экшены и текстуры</a><a href="/fotoredaktory">Фоторедакторы</a><a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a><a href="/materials">Все материалы</a></aside></div><footer>Про фото PRO · <a href="/materials">Все материалы</a> · <a href="/instrumenty/kalkulyator-ekspozicii">Калькулятор экспозиции</a> · <a href="/sitemap.xml">Карта сайта</a></footer><script src="/search.js?v=20261114-full" defer></script><script type="text/javascript">
+  (() => {
+    const script = document.createElement("script");
+    script.src = "https://cdn1.moe.video/p/cr.js";
+    script.onload = () => {
+      addContentRoll({
+        width: '100%',
+        placement: 10518,
+        promo: true,
+        advertCount: 50,
+        slot: 'page',
+        sound: 'onclick',
+        reloadAfterClose: 20,
+        deviceMode: 'all',
+        background: 'none',
+        fly: {
+          mode: 'stick',
+          width: 445,
+          closeSecOffset: 10,
+          position: 'bottom-right',
+          indent: {
+            left: 0,
+            right: 0,
+            top: 0,
+            bottom: 0,
+          },
+          positionMobile: 'bottom',
+        },
+      });
+    };
+    document.body.append(script);
+  })();
+</script></body></html>

@@ -1,0 +1,6 @@
+(()=>{const q=new URLSearchParams(location.search).get('s');if(!q)return;const out=document.querySelector('main');const term=q.trim().slice(0,100);out.replaceChildren();const h=document.createElement('h1');h.textContent='Результаты поиска';out.append(h);if(!term)return;
+const PAGE=20;let results=[],shown=0;const more=document.createElement('button');more.type='button';more.textContent='Показать ещё';more.hidden=true;
+const msg=t=>{const p=document.createElement('p');p.textContent=t;out.append(p)};
+async function render(){more.hidden=true;const batch=await Promise.all(results.slice(shown,shown+PAGE).map(r=>r.data()));shown+=batch.length;for(const x of batch){const a=document.createElement('a');a.href=x.url;a.textContent=(x.meta&&x.meta.title)||x.url;const p=document.createElement('p');p.innerHTML=x.excerpt;const section=document.createElement('section');section.append(a,p);out.insertBefore(section,more)}more.hidden=shown>=results.length}
+more.addEventListener('click',()=>{render()});out.append(more);
+import('/pagefind/pagefind.js').then(async pf=>{await pf.options({excerptLength:30});const s=await pf.search(term);results=s.results;if(!results.length){out.insertBefore(Object.assign(document.createElement('p'),{textContent:'Ничего не найдено.'}),more);return}await render()}).catch(()=>msg('Поиск временно недоступен.'))})();
